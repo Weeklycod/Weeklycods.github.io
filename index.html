@@ -1,106 +1,31 @@
-```html
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weeklycod</title>
-
-    <script
-        src="https://challenges.cloudflare.com/turnstile/v0/api.js"
-        async defer>
-    </script>
-
-    <script
-        type="module"
-        src="https://static.cloudflareinsights.com/beacon.min.js"
-        data-cf-beacon='{"token":"76bf605a129b4fceb6ad8de591febd79"}'>
-    </script>
-
-    <style>
-        body {
-            color: black;
-            font-family: Arial, sans-serif;
-            margin: 0;
-        }
-
-        .verification-container {
-            max-width: 420px auto;
-            margin: 60px auto;
-            padding: 25px;
-            text-align: center;
-        }
-
-        .captcha-box {
-            margin-top: 25px;
-            padding: 22px;
-            border: 1px solid #ddd;
-            border-radius: 14px;
-            background: white;
-            color: #222;
-        }
-
-        .captcha-box p {
-            color: #777;
-            font-size: 14px;
-        }
-
-        .cf-turnstile {
-            display: flex;
-            justify-content: center;
-            margin-top: 18px;
-        }
-
-        .website-content {
-            display: none;
-            padding: 20px;
-        }
-    </style>
-</head>
-
-<body>
-
-    <div class="verification-container" id="verification">
-             <p>Please verify that you are human to continue.</p>
-
-        <div class="captcha-box">
-            <h3>Human Verification powered by CLoudflare </h3>
-            <p>Complete the verification below.</p>
-
-            <div class="cf-turnstile"
-                 data-sitekey="0x4AAAAAAHMRDp21XtI7iNkc"
-                 data-callback="captchaSuccess">
-            </div>
-
-            <p id="captcha-status"></p>
-        </div>
-    </div>
-
-    <main class="website-content" id="website">
-        <h1 style="color: red;">
-            This is website made by Weeklycod
-        </h1>
-
-        <hr>
-
-        <p>
-            Hi <br>
-            this is weeklycod
-        </p>
-
-        <hr>
-    </main>
-
-    <script>
-        function captchaSuccess(token) {
-            document.getElementById("captcha-status").textContent =
-                "Verification completed. Checking security...";
-
-            // Server-side verification will be added next.
-            document.getElementById("captcha-status").textContent =
-                "CAPTCHA completed. Server verification is still required.";
-        }
-    </script>
-
-</body>
+<html lang="en" style="color: black;">
+    <head>
+  <script
+  src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+  async defer>
+</script> <!-- Captcha by Cloud flare --> 
+<div class="cf-turnstile"
+     data-sitekey="0x4AAAAAAHMRDp21XtI7iNkc">
+</div>
+<!-- Cloudflare Web Analytics -->
+<script
+  type="module"
+  src="https://static.cloudflareinsights.com/beacon.min.js"
+  data-cf-beacon="{&quot;token&quot;:&quot;76bf605a129b4fceb6ad8de591febd79&quot;}"
+></script>
+<!-- End Cloudflare Web Analytics -->
+             <title>
+            Weeklycods html page
+        </title>
+    </head>
+    <body>
+      <h1 style="color: red;">
+            This is website made by Weeklycod 
+      </h1>
+      <hr>
+      <p>
+        Hi <br> this is weeklycod
+      </p>
+      <hr>                                     
 </html>
